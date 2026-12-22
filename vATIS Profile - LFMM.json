@@ -14782,15 +14782,15 @@
           "voice": "RNP ZULU"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         }
       ],
       "airportConditionDefinitions": [],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         }
@@ -19087,7 +19087,7 @@
       ],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         },
@@ -33500,9 +33500,9 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "PDC_ACTIVE",
@@ -33533,7 +33533,7 @@
       "airportConditionDefinitions": [],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         },
@@ -35798,9 +35798,9 @@
           "voice": "EIGHT YANKEE"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "PDC_ACTIVE",
@@ -35852,7 +35852,7 @@
       ],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         },
