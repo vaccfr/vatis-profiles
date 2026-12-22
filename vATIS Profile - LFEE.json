@@ -2,7 +2,7 @@
     "name": "LFEE Reims FIR",
     "id": "35457410-afe2-4272-9adb-d149385a3d10",
     "updateUrl": "https://raw.githubusercontent.com/vaccfr/vatis-profiles/refs/heads/main/vATIS%20Profile%20-%20LFEE.json",
-    "updateSerial": 2026112601,
+    "updateSerial": 2026122201,
     "stations": [
         {
             "id": "4fd50b0e-5eef-4ef9-91af-6c7a46ebb227",
@@ -8664,8 +8664,8 @@
                 },
                 {
                     "variableName": "PDC_ACTIVE",
-                    "text": "DATALINK CLEARANCE AVAILABLE LFSB.",
-                    "voice": "DATALINK CLEARANCE AVAILABLE LFSB"
+                    "text": "DATALINK CLEARANCE AVAILABLE LFXX.",
+                    "voice": "DATALINK CLEARANCE AVAILABLE LFXX"
                 },
                 {
                     "variableName": "SID",
@@ -10835,5 +10835,5 @@
             ]
         }
     ],
-    "version": 5
+    "version": 6
 }
