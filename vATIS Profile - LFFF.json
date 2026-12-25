@@ -2,7 +2,7 @@
   "name": "LFFF Paris FIR",
   "id": "4bceecc9-3b1c-43b6-9219-c6275031cced",
   "updateUrl": "https://raw.githubusercontent.com/vaccfr/vatis-profiles/refs/heads/main/vATIS%20Profile%20-%20LFFF.json",
-  "updateSerial": 2026122202,
+  "updateSerial": 2026122501,
   "stations": [
     {
       "id": "a0fbb0d0-d535-4c55-a6e8-92340ec0a204",
@@ -25155,10 +25155,10 @@
         {
           "id": "0c6fa667-b19a-4def-a167-6d5a330ca8f8",
           "ordinal": 6,
-          "name": "DEP RWY 24 | ARR RWY 25 (WL / ILS Z)",
+          "name": "DEP RWY 24 | ARR RWY 25 (WL / ILS)",
           "airportConditions": "",
           "notams": "",
-          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS_Z RWY25\r\nARR RWY25 DEP RWY24 SID 2W\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
+          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS RWY25\r\nARR RWY25 DEP RWY24 SID 2W\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -25172,10 +25172,10 @@
         {
           "id": "3f25866b-3669-4225-b861-969f8997f9eb",
           "ordinal": 7,
-          "name": "DEP RWY 20 | ARR RWY 25 (WL / ILS Y)",
+          "name": "DEP RWY 20 | ARR RWY 25 (WL / ILS)",
           "airportConditions": "",
           "notams": "",
-          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS_Y RWY25\r\nARR RWY25 DEP RWY20 SID 2A\r\nRSCD\r\n[ARPT_COND]\r\nRWY24 CLSD DUE TO WORKS\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\nHELICOPTER TRANSIT IS CLSD OHD TWR\r\nCROSSED RWY OPERATION IN FORCE\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
+          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS RWY25\r\nARR RWY25 DEP RWY20 SID 2Y\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\nHELICOPTER TRANSIT IS CLSD OHD TWR\r\nCROSSED RWY OPERATION IN FORCE\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -25189,10 +25189,10 @@
         {
           "id": "0461c54d-9925-4a6f-935e-980fd44ecca1",
           "ordinal": 8,
-          "name": "DEP RWY 25 | ARR RWY 25 (WL / ILS Y)",
+          "name": "DEP RWY 25 | ARR RWY 25 (WL / ILS)",
           "airportConditions": "",
           "notams": "",
-          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS_Y RWY25\r\nARR RWY25 DEP RWY25 SID 2X\r\nRSCD\r\n[ARPT_COND]\r\nRWY24 CLSD DUE TO WORKS\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\nHELICOPTER TRANSIT IS CLSD OHD TWR\r\nCROSSED RWY OPERATION IN FORCE\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
+          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS RWY25\r\nARR RWY25 DEP RWY25 SID 2X\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -25287,10 +25287,10 @@
         {
           "id": "bdb0ab47-6fa0-4803-b984-856bd66397e9",
           "ordinal": 14,
-          "name": "DEP RWY 24 | ARR RWY 25 (IPOW / ILS Z)",
+          "name": "DEP RWY 24 | ARR RWY 25 (IPOW / ILS)",
           "airportConditions": "",
           "notams": "",
-          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS_Z RWY25\r\nARR RWY25 DEP RWY24 SID 2Q\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
+          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS RWY25\r\nARR RWY25 DEP RWY24 SID 2Q\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -25304,10 +25304,10 @@
         {
           "id": "940e9fec-7a7f-4ccc-9b00-8dbaefd172f7",
           "ordinal": 15,
-          "name": "DEP RWY 20 | ARR RWY 25 (IPOW / ILS Y)",
+          "name": "DEP RWY 20 | ARR RWY 25 (IPOW / ILS)",
           "airportConditions": "",
           "notams": "",
-          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS_Y RWY25\r\nARR RWY25 DEP RWY20 SID 2B\r\nRSCD\r\n[ARPT_COND]\r\nRWY24 CLSD DUE TO WORKS\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\nHELICOPTER TRANSIT IS CLSD OHD TWR\r\nCROSSED RWY OPERATION IN FORCE\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING] ",
+          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS RWY25\r\nARR RWY25 DEP RWY20 SID 2S\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\nHELICOPTER TRANSIT IS CLSD OHD TWR\r\nCROSSED RWY OPERATION IN FORCE\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING] ",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -25320,11 +25320,11 @@
         },
         {
           "id": "7dd21fa5-2185-4c43-9f9e-b75acc16e8de",
-          "ordinal": 15,
-          "name": "DEP RWY 25 | ARR RWY 25 (IPOW / ILS Y)",
+          "ordinal": 16,
+          "name": "DEP RWY 25 | ARR RWY 25 (IPOW / ILS)",
           "airportConditions": "",
           "notams": "",
-          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS_Y RWY25\r\nARR RWY25 DEP RWY25 SID 2R\r\nRSCD\r\n[ARPT_COND]\r\nRWY24 CLSD DUE TO WORKS\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\nHELICOPTER TRANSIT IS CLSD OHD TWR\r\nCROSSED RWY OPERATION IN FORCE\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING] ",
+          "template": "LFPO ATIS [ATIS_CODE]\r\n[TIME]\r\nEXPECT ILS RWY25\r\nARR RWY25 DEP RWY25 SID 2R\r\nRSCD\r\n[ARPT_COND]\r\n[TL]\r\nOPS\r\n[NOTAMS]\r\nHELICOPTER TRANSIT IS CLSD OHD TWR\r\nCROSSED RWY OPERATION IN FORCE\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[CLOUDS]\r\n[TEMP] [DEW]\r\n[PRESSURE]\r\nPHENOMENA : NIL\r\n[PRESENT_WX]\r\n[CLOSING] ",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -25407,14 +25407,9 @@
           "voice": "RUNWAY TWO FIVE"
         },
         {
-          "variableName": "ILS_Y",
-          "text": "ILS Y",
-          "voice": "ILS YANKEE"
-        },
-        {
-          "variableName": "ILS_Z",
-          "text": "ILS Z",
-          "voice": "ILS ZULU"
+          "variableName": "ILS",
+          "text": "ILS",
+          "voice": "AYE ELL ESS"
         },
         {
           "variableName": "LVP_IN_FORCE",
@@ -25495,6 +25490,26 @@
           "variableName": "2B",
           "text": "2B",
           "voice": "TWO BRAVO"
+        },
+        {
+          "variableName": "2R",
+          "text": "2R",
+          "voice": "TWO ROMEO"
+        },
+        {
+          "variableName": "2X",
+          "text": "2X",
+          "voice": "TWO EX RAY"
+        },
+        {
+          "variableName": "2Y",
+          "text": "2Y",
+          "voice": "TWO YANKEE"
+        },
+        {
+          "variableName": "2S",
+          "text": "2S",
+          "voice": "TWO SIERRA"
         }
       ],
       "patterns": [],
@@ -28130,5 +28145,5 @@
       "datisAppendNotams": ""
     }
   ],
-  "version": 9
+  "version": 10
 }
