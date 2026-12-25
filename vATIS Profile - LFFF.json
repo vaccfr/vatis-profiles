@@ -2,7 +2,7 @@
   "name": "LFFF Paris FIR",
   "id": "4bceecc9-3b1c-43b6-9219-c6275031cced",
   "updateUrl": "https://raw.githubusercontent.com/vaccfr/vatis-profiles/refs/heads/main/vATIS%20Profile%20-%20LFFF.json",
-  "updateSerial": 2026112602,
+  "updateSerial": 2026122202,
   "stations": [
     {
       "id": "a0fbb0d0-d535-4c55-a6e8-92340ec0a204",
@@ -5041,9 +5041,9 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "2V",
@@ -5080,7 +5080,7 @@
       "airportConditionDefinitions": [],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         }
@@ -7565,9 +7565,9 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "1E",
@@ -7594,7 +7594,7 @@
       "airportConditionDefinitions": [],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         }
@@ -12561,9 +12561,9 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "PDC_ACTIVE",
@@ -12666,7 +12666,7 @@
       ],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         },
@@ -15240,14 +15240,14 @@
           "voice": "PHENOMENA"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "PDC_ACTIVE",
-          "text": "DATALINK CLEARANCE AVAILABLE LFXX",
-          "voice": "DATALINK CLEARANCE AVAILABLE LFXX"
+          "text": "DATALINK CLEARANCE AVAILABLE LFPG",
+          "voice": "DATALINK CLEARANCE AVAILABLE LFPG"
         },
         {
           "variableName": "CDM_ACTIVE",
@@ -15405,7 +15405,7 @@
       ],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         },
@@ -17858,14 +17858,14 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "PDC_ACTIVE",
           "text": "DATALINK CLEARANCE AVAILABLE LFXX.",
-          "voice": "DATALINK CLEARANCE AVAILABLE COXX"
+          "voice": "DATALINK CLEARANCE AVAILABLE LFXX"
         },
         {
           "variableName": "CDM_ACTIVE",
@@ -22706,14 +22706,14 @@
           "voice": "RUNWAY TWO FIVE RIGHT"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "PDC_ACTIVE",
           "text": "DATALINK CLEARANCE AVAILABLE LFXX.",
-          "voice": "DATALINK CLEARANCE AVAILABLE COXX"
+          "voice": "DATALINK CLEARANCE AVAILABLE LFXX"
         },
         {
           "variableName": "CDM_ACTIVE",
@@ -22771,7 +22771,7 @@
       ],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         }
@@ -25417,14 +25417,14 @@
           "voice": "ILS ZULU"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "PDC_ACTIVE",
-          "text": "DATALINK CLEARANCE AVAILABLE LFXX",
-          "voice": "DATALINK CLEARANCE AVAILABLE LFXX"
+          "text": "DATALINK CLEARANCE AVAILABLE LFPO",
+          "voice": "DATALINK CLEARANCE AVAILABLE LFPO"
         },
         {
           "variableName": "CDM_ACTIVE",
@@ -25522,7 +25522,7 @@
       ],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         },
@@ -28054,9 +28054,9 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         },
         {
           "variableName": "SID",
@@ -28118,7 +28118,7 @@
       "airportConditionDefinitions": [],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         }
@@ -28130,5 +28130,5 @@
       "datisAppendNotams": ""
     }
   ],
-  "version": 8
+  "version": 9
 }

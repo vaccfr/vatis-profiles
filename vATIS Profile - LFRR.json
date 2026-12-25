@@ -14589,16 +14589,16 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         }
       ],
       "patterns": [],
       "airportConditionDefinitions": [],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         }
@@ -17049,16 +17049,16 @@
           "voice": "VOR DME"
         },
         {
-          "variableName": "LVP_ENFORCE",
-          "text": "LOW VISIBILITY PROCEDURES ENFORCE.",
-          "voice": "LOW VISIBILITY PROCEDURES ENFORCE"
+          "variableName": "LVP_IN_FORCE",
+          "text": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA.",
+          "voice": "LOW VISIBILITY PROCEDURES IN FORCE. CHECK YOUR MINIMA"
         }
       ],
       "patterns": [],
       "airportConditionDefinitions": [],
       "notamDefinitions": [
         {
-          "text": "LVP_ENFORCE",
+          "text": "LVP_IN_FORCE",
           "ordinal": 1,
           "enabled": false
         }
